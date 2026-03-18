@@ -1,0 +1,31 @@
+{
+  "name": "trans-cli",
+  "version": "1.0.0",
+  "description": "CLI 国际化工具，用于提取中文文案并生成 locale 文件",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "trans-cli": "./index.js"
+  },
+  "scripts": {
+    "detect": "node index.js detect --src ./test/src",
+    "extract": "node index.js extract --src ./test/src --output ./test/locale"
+  },
+  "keywords": [
+    "i18n",
+    "国际化",
+    "cli"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@babel/core": "^7.24.0",
+    "@babel/generator": "^7.24.0",
+    "@babel/parser": "^7.24.0",
+    "@babel/traverse": "^7.24.0",
+    "commander": "^12.0.0",
+    "fs-extra": "^11.2.0",
+    "glob": "^10.3.0"
+  },
+  "packageManager": "pnpm@10.10.0+sha512.d615db246fe70f25dcfea6d8d73dee782ce23e2245e3c4f6f888249fb568149318637dca73c2c5c8ef2a4ca0d5657fb9567188bfab47f566d1ee6ce987815c39"
+}
